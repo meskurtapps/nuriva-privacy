@@ -40,7 +40,7 @@
 </div>
 
 <h1>Kebijakan Privasi</h1>
-<p class="meta"><strong>Terakhir diperbarui: <time datetime="2026-12-07">2026-12-07</time></strong></p>
+<p class="meta"><strong>Terakhir diperbarui: <time datetime="2026-12-09">2026-12-09</time></strong></p>
 
 <p>Nuriva menghormati privasi penggunanya. Kebijakan Privasi ini menjelaskan informasi yang dapat diproses ketika Anda menggunakan aplikasi seluler Nuriva, alasan informasi tersebut diperlukan, dan bagaimana informasi tersebut ditangani.</p>
 
@@ -116,6 +116,17 @@
 <h2>Kartu yang dapat diunduh</h2>
 <p>Jika Anda memilih untuk mengunduh gambar kartu beresolusi tinggi, Nuriva mengambilnya melalui HTTPS via Cloudflare dan menyimpannya di perangkat untuk digunakan secara luring. Permintaan ini tidak memuat ID akun Nuriva atau kredensial masuk Anda. Layanan pengiriman dapat memproses informasi teknis seperti alamat IP dan jalur permintaan.</p>
 <p><a href="https://delete.nuriva.app/id/">Hapus akun dan data</a></p>
+</section>
+
+<section id="r23-privacy-additions">
+<h2>Sesi tamu, akun, dan pencadangan cloud</h2>
+<p>Nuriva dapat membuat pengenal tamu teknis melalui Firebase untuk mengamankan fitur daring dan memberi aplikasi akses ke layanannya. Jika Anda mendaftar dengan email atau Google, Firebase Authentication memproses pengenal akun dan data masuk Anda. Fitur utama dapat digunakan tanpa mendaftar.</p>
+<p>Jika Anda memulai pencadangan cloud, Nuriva menyimpan preferensi aplikasi dan tampilan yang tercakup, favorit, pengaturan profil keagamaan dan kalender, serta kemajuan ibadah dan khatam di Firebase Firestore pada akun Anda. Catatan ini dapat mengungkapkan preferensi keagamaan Anda. Koreksi waktu salat khusus perangkat yang terkait dengan koordinat dikecualikan dari cadangan cloud. Penghapusan akun menghapus akun beserta cadangan cloud yang terkait. Anda dapat meminta penghapusan melalui aplikasi atau <a href="https://delete.nuriva.app/id/">halaman penghapusan akun Nuriva</a>.</p>
+<h2>Lokasi, peta kiblat, dan masjid terdekat</h2>
+<p>Nuriva menggunakan lokasi perkiraan atau presisi yang Anda izinkan, atau lokasi yang Anda pilih secara manual, untuk waktu salat dan kiblat. Untuk menemukan nama tempat, layanan geokode Android dapat memproses koordinat secara daring, bergantung pada perangkat dan penyedia. Saat peta kiblat dibuka, permintaan petak peta untuk area yang ditampilkan dikirim ke OpenStreetMap. Permintaan ini dapat mengungkapkan area yang ditampilkan, alamat IP, dan informasi teknis aplikasi. Saat Anda membuka fitur masjid terdekat, Nuriva memulai pencarian di peta eksternal. Jika Anda memilih kota secara manual, lokasinya ditambahkan ke pencarian. Jika tidak, pencarian umum dibuka tanpa meminta lokasi perangkat untuk tindakan ini. Jika aplikasi peta tidak dapat dibuka, pencarian dapat dibuka di situs Google Maps. Layanan peta tunduk pada ketentuan privasi masing-masing.</p>
+<h2>Audio dan data teknis</h2>
+<p>Jika Anda memulai latihan Al-Fatihah dan mengizinkan mikrofon, penyedia pengenalan ucapan yang dipilih di perangkat Anda memproses audio. Pemrosesan dapat berlangsung secara daring, bergantung pada penyedia dan pengaturan perangkat. Nuriva menggunakan teks yang dikenali dan skor keyakinan jika tersedia untuk memberikan umpan balik. Nuriva tidak menyimpan rekaman atau riwayat latihan.</p>
+<p>Saat Anda mengunduh kartu resolusi tinggi, Cloudflare dapat memproses informasi teknis seperti alamat IP, jalur permintaan, dan negara yang disimpulkan dari alamat IP untuk mengirimkan berkas. Cloudflare menyatakan masa penyimpanan minimal 31 hari untuk himpunan log permintaan HTTP berbasis sampel yang digunakan di sini. Permintaan kartu tidak menyertakan pengenal akun Nuriva atau kredensial masuk. Versi ini tidak menampilkan iklan dan tidak menggunakan Firebase Analytics. Layanan instalasi dan integritas aplikasi Firebase dapat memproses informasi teknis untuk fungsi aplikasi dan keamanan. Pengiriman laporan otomatis Crashlytics dinonaktifkan dalam versi ini.</p>
 </section>
 
 <footer>© 2026 Nuriva</footer>
